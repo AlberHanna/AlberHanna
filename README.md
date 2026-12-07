@@ -1,16 +1,22 @@
-## Hi there 👋
+### Hi, I'm Alber Hanna
 
-<!--
-**AlberHanna/AlberHanna** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+System Administrator at the American University in Cairo. I keep Linux and Windows
+servers running: Active Directory with OUs and Group Policy, patching and hardening,
+backup and recovery, Hyper-V, and the server and network troubleshooting that comes up
+day to day.
 
-Here are some ideas to get you started:
+RHCSA certified. Working toward DevOps through hands-on projects with Terraform,
+Ansible, Docker and AWS.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Day to day:** Windows Server · Linux (RHEL, Ubuntu) · Active Directory / GPO · Hyper-V · Bash · Ansible · Terraform · Docker · AWS · Git
+
+**Projects**
+
+- [terraform-project](https://github.com/AlberHanna/terraform-project) — AWS infrastructure in Terraform: VPC with public and private subnets, EC2, a public ALB and an internal load balancer, remote state in S3 with DynamoDB locking.
+- [LinuxUserConsole](https://github.com/AlberHanna/LinuxUserConsole) — Whiptail menu for Linux user and group administration.
+- [lamp_project](https://github.com/AlberHanna/lamp_project) — Role-based Ansible playbook that deploys a LAMP stack across multiple servers.
+- [apache_project](https://github.com/AlberHanna/apache_project) — Ansible deployment of an SSL Apache virtual host with basic auth.
+
+**Certifications:** RHCSA · Red Hat RH124 and RH134 · VMware vSphere ICM · CCNA Introduction to Networks
+
+**Find me:** [LinkedIn](https://www.linkedin.com/in/alber-hanna/)
